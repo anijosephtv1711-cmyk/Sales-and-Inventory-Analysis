@@ -54,8 +54,8 @@ Total Customers = DISTINCTCOUNT(Customer[CustomerFullName])
 -- Total Discount Given
 Total Discount Given = SUM(Sales[Discount])
 
--- Average Unit Price
-Avg Unit Price = AVERAGE(Sales[UnitPrice])
+-- Discount Rate % = 
+DIVIDE(SUM(Sales[Discount]),SUM(Sales[TotalAmount]),0) * 100
 ```
 
 ---
