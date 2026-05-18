@@ -83,11 +83,8 @@ DIVIDE(SUM(Sales[Discount]),SUM(Sales[TotalAmount]),0) * 100
 
 ---
 
-## 📷 Dashboard Preview
+## Dashboard Preview
 
-> *Open the `.pbix` file in Power BI Desktop to explore the full interactive dashboard.*
-> `Screenshot_sales_Inventory.png` 
+![Dashboard Preview](Screenshot_sales_Inventory
+.png)
 
-
-
-> ⭐ If you found this project helpful, please consider giving it a star on GitHub!
