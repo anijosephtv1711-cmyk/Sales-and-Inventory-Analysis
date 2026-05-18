@@ -89,6 +89,5 @@ Avg Unit Price = AVERAGE(Sales[UnitPrice])
 > `Screenshot_sales_Inventory.png` 
 
 
----
 
 > ⭐ If you found this project helpful, please consider giving it a star on GitHub!
